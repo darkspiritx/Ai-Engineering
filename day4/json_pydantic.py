@@ -50,7 +50,6 @@ messages = {
 messages = [message_system,messages]
 response = client.chat.completions.create (model = model, messages = messages, response_format=response_format,temperature=2)
 
-
 answer = response.choices[0].message.content
 print(answer)
 
