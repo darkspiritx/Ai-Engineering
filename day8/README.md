@@ -1,41 +1,66 @@
-# Day 8 – AI Resume and Job Description Matcher
+# Day 8 – Prompt Chaining
 
 ## Overview
-This project uses a Large Language Model (LLM) to analyze a candidate's resume and compare the extracted skills with the requirements of a Job Description (JD).
 
-## Workflow
-1. Extract skills from the candidate resume.
-2. Extract required skills from the Job Description.
-3. Compare both skill sets using an LLM.
-4. Generate a candidate matching score and evaluation.
+Day 8 of my AI Engineering journey focuses on **Prompt Chaining**, a technique used to build structured workflows by connecting multiple prompts.
 
-## Concepts Learned
-- Prompt Engineering
-- LLM-based Information Extraction
-- Resume Skill Extraction
-- Job Description Analysis
-- Skill Matching
-- Multi-step LLM Workflows
+Instead of solving a complex task with a single prompt, Prompt Chaining breaks it into smaller steps. The output of one prompt becomes the input for the next prompt.
+
+## What I Learned
+
+- Understanding Prompt Chaining.
+- Breaking complex tasks into smaller steps.
+- Connecting multiple prompts in a sequence.
+- Passing the output of one LLM call to another.
+- Building structured, multi-step AI workflows.
+- Understanding how prompt chaining improves workflow organization.
+
+## How Prompt Chaining Works
+
+1. **Input:** Provide the initial input.
+2. **First Prompt:** Process the input using an LLM.
+3. **Output:** Capture the response from the first prompt.
+4. **Second Prompt:** Pass the previous output into another prompt.
+5. **Final Output:** Generate the final result after completing the chain.
+
+## Example Workflow
+
+```text
+User Input
+    |
+    v
+Prompt 1: Extract Key Information
+    |
+    v
+Prompt 2: Analyze Information
+    |
+    v
+Prompt 3: Generate Final Response
+    |
+    v
+Final Output
+```
+
+## Key Takeaway
+
+Prompt Chaining helps developers create complex AI applications through smaller, connected LLM tasks. It makes workflows more structured, modular, and easier to maintain.
 
 ## Technologies
+
 - Python
 - Groq API
-- python-dotenv
+- Large Language Models (LLMs)
+- Prompt Engineering
 
-## Execution
-```bash
-uv sync
-uv run python chain.py
-```
+## Learning Goals
 
-## Environment Variable
-Create a `.env` file:
+- Build multi-step LLM applications.
+- Understand sequential prompt execution.
+- Create reusable prompt workflows.
+- Explore advanced AI Engineering concepts.
 
-```env
-GROQ_API_KEY=your_groq_api_key
-```
+---
 
-## Learning Outcome
-Learned how to build a multi-step AI workflow that extracts information from resumes and job descriptions and evaluates candidate-job compatibility.
+**Part of my AI Engineering Learning Journey – Day 8.**descriptions and evaluates candidate-job compatibility.
 
 *Note: The current resume and job description are sample data. Use anonymized or dummy candidate information in public repositories.*
