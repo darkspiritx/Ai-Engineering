@@ -1,0 +1,14 @@
+* [33m2f80b34[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m day9
+[31m|[m * [33m9f9626c[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Update README.md
+[31m|[m[31m/[m  
+* [33m756a749[m Update repository README with Day 1–8 learning journey
+*   [33mbb94204[m Merge remote-tracking branch 'origin/main'
+[33m|[m[34m\[m  
+[33m|[m * [33md2beb51[m Remove Week 2 Day 1 files
+[33m|[m *   [33m3b0ff6f[m Merge Week 2 Day 1 into main
+[33m|[m [35m|[m[36m\[m  
+[33m|[m [35m|[m * [33m63c3e9d[m[33m ([m[1;31morigin/master[m[33m)[m Add week2 day1 project
+[33m|[m [35m|[m * [33m5363bcb[m Start week 2
+[33m|[m * [33m0af0127[m Update README.md
+* [36m|[m [33m823edbd[m Add Day 7 ReAct Agent and Day 8 Resume Matcher
+[36m|[m[36m/[m  
